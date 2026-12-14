@@ -1,5 +1,7 @@
 # Content Security Lab Reviews
 
+**Blog:** [Content Security Lab — chickendays.com](https://chickendays.com/) · Reviews: [Research Notes](https://chickendays.com/category/research-notes/)
+
 Code and our measurements for **Research Notes** reviews on
 [chickendays.com](https://chickendays.com/). The first six folders are our own
 implementations of the cited methods; we did not find the authors' experimental
